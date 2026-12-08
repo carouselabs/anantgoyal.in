@@ -36,7 +36,7 @@ const ME = {
   email: "hello@anantgoyal.in",
   // US law (CAN-SPAM) needs a postal address in every commercial email sent to
   // people in the US. Fill this in before sending to US leads.
-  postalAddress: "",
+  postalAddress: "Anant Goyal · Jaipur, Rajasthan, India",
 };
 
 const ASSETS = process.env.ASSETS_BASE ?? "https://anantgoyal.in/email-assets/outreach-v2";
