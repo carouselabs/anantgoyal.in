@@ -1,0 +1,24 @@
+Hi {{firstName}},
+
+{{opener}} Until that hire is up to speed, every campaign still needs designing and building, and that usually lands on you.
+
+An email design desk for {{company}}:
+
+- Campaign and flow emails, designed for your brand
+- Hand-coded and set up as Klaviyo templates your team can reuse
+- Checked in Gmail, Outlook, Apple Mail and Yahoo, on phone and desktop
+- A flexible contract instead of a new hire
+
+Want me to take your next campaign? Reply with the brief, or a link to the last email you sent.
+
+My work: https://anantgoyal.in/email-design
+
+Anant
+
+--
+
+Anant Goyal
+
+Email design & development
+
+anantgoyal.in | hello@anantgoyal.in

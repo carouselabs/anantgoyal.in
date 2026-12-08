@@ -1,0 +1,19 @@
+Hi {{firstName}},
+
+{{opener}} If your team could use an extra pair of hands on email design, that's what I do.
+
+I'm Anant, an email designer and developer. I design emails for your brand, hand-code them and set them up as reusable templates in Klaviyo or whatever platform you use. Each one is checked in Gmail, Outlook, Apple Mail and Yahoo before you see it.
+
+Some recent work: https://anantgoyal.in/email-design
+
+Worth trying me on your next campaign?
+
+Anant
+
+--
+
+Anant Goyal
+
+Email design & development
+
+anantgoyal.in | hello@anantgoyal.in

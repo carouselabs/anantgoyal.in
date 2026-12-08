@@ -1,0 +1,17 @@
+Hi {{firstName}},
+
+{{opener}} Here's the kind of change I make. Same message, same offer:
+
+Before and after: https://anantgoyal.in/email-design
+
+Send me {{rebuild}} and I'll rebuild it the same way, free, so you can judge the work before you spend anything. Just reply to this email.
+
+Anant
+
+--
+
+Anant Goyal
+
+Email design & development
+
+anantgoyal.in | hello@anantgoyal.in

@@ -1,0 +1,23 @@
+Hi {{firstName}},
+
+{{opener}} In a busy month, design and build is usually the first queue to back up.
+
+I'm an email designer and developer, and I work white-label for agencies. Your name stays on everything, and I never talk to your clients.
+
+1. You send the brief: copy, brand files and any templates the client already has.
+2. I design and code it: in the client's brand, tested in Gmail, Outlook, Apple Mail and Yahoo.
+3. You ship it as {{company}}: Klaviyo-ready templates, handed back to your team.
+
+Could I take one overflow job as a trial? Send me the next brief that's waiting.
+
+My work: https://anantgoyal.in/email-design
+
+Anant
+
+--
+
+Anant Goyal
+
+Email design & development
+
+anantgoyal.in | hello@anantgoyal.in

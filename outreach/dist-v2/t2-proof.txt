@@ -1,0 +1,21 @@
+Hi {{firstName}},
+
+{{opener}} Every send goes out faster when it starts from on-brand templates your team can rearrange.
+
+That's what I design and build. Three recent emails (a seasonal sale, a welcome series and a product launch):
+
+https://anantgoyal.in/email-design
+
+Hand-coded HTML, Klaviyo-ready blocks, tested in Gmail, Outlook, Apple Mail and Yahoo, on phone and desktop.
+
+Would a template set for {{company}} help your team? Reply and I'll send a short plan.
+
+Anant
+
+--
+
+Anant Goyal
+
+Email design & development
+
+anantgoyal.in | hello@anantgoyal.in
